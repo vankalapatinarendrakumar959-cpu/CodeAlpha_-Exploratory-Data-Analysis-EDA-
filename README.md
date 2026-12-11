@@ -2,7 +2,7 @@
 
 ## 🌐 Live Website
 
-🚀 [**Open EDA Management System Live Dashboard**]((https://6zszsgyw4iwesijh3q7xpm.streamlit.app/))
+🚀 [**Open EDA Management System Live Dashboard**](https://6zszsgyw4iwesijh3q7xpm.streamlit.app/)
 
 ## 📌 Overview
 
