@@ -1,8 +1,7 @@
 # EDA Management System
 
 ## 🌐 Live Website
-[Click here to open the Live EDA Dashboard]([6zszsgyw4iwesijh3q7xpm](https://6zszsgyw4iwesijh3q7xpm.streamlit.app/))
-
+[Click here to open the Live EDA Dashboard](https://6zszsgyw4iwesijh3q7xpm.streamlit.app/)
 ## 📊 Project Overview
 A Python-based web application built using Streamlit to upload, manage, explore, analyze, and visualize datasets.
 
