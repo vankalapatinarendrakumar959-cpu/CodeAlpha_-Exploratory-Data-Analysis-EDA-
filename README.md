@@ -73,7 +73,7 @@ The application allows users to explore the dataset, view records, edit data, an
 ## 📸 Project Demo
 
 ### EDA Dashboard Screenshots (PDF)
-[📄 View EDA Dashboard Demo PDF](./EDA_Dashboard_Demo.pdf.pdf)
+[📄 View EDA Dashboard Demo PDF](https://github.com/vankalapatinarendrakumar959-cpu/CodeAlpha_-Exploratory-Data-Analysis-EDA-/blob/main/EDA_Dashboard_Demo.pdf.pdf?utm_source=chatgpt.com)
 
 The demo PDF includes screenshots of the application interface, dataset management, dashboard analysis, charts, and descriptive statistics.
 
