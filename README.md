@@ -2,7 +2,7 @@
 
 ## 🌐 Live Website
 
-🚀 [**Open EDA Management System Live Dashboard**](YOUR_STREAMLIT_APP_URL)
+🚀 [**Open EDA Management System Live Dashboard**]((https://6zszsgyw4iwesijh3q7xpm.streamlit.app/))
 
 ## 📌 Overview
 
@@ -74,7 +74,7 @@ The application allows users to explore the dataset, view records, edit data, an
 
 ### EDA Dashboard Screenshots (PDF)
 
-[📄 View / Download EDA Dashboard Demo PDF](EDA_Dashboard_Demo.pdf)
+[📄 View / Download EDA Dashboard Demo PDF](Click here to open and view your EDA Dashboard Demo PDF⁠)
 
 The demo PDF includes screenshots of the application interface, dataset management, dashboard analysis, charts, and descriptive statistics.
 
