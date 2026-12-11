@@ -73,8 +73,7 @@ The application allows users to explore the dataset, view records, edit data, an
 ## 📸 Project Demo
 
 ### EDA Dashboard Screenshots (PDF)
-
-[📄 View / Download EDA Dashboard Demo PDF](Click here to open and view your EDA Dashboard Demo PDF⁠)
+[View EDA Dashboard Demo PDF](EDA_Dashboard_Demo.pdf.pdf)
 
 The demo PDF includes screenshots of the application interface, dataset management, dashboard analysis, charts, and descriptive statistics.
 
