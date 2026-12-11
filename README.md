@@ -1,40 +1,82 @@
-# EDA Management System (Streamlit + Supabase)
+# EDA Management System
 
-A small Streamlit workspace for uploading CSV/Excel datasets, storing them in Supabase, editing rows, and exploring data with charts.
+## Overview
+The EDA Management System is a Python-based web application built using Streamlit. It helps users upload, manage, explore, analyze, and visualize datasets through an interactive dashboard.
 
-## 1. Create database tables
+## Features
+- Upload CSV and Excel datasets.
+- Store datasets permanently using Supabase.
+- Add, edit, and delete dataset records.
+- Interactive data tables.
+- Filter and explore datasets.
+- Generate charts and visualizations.
+- Download filtered datasets in CSV and Excel formats.
+- Password-protected application access.
 
-In Supabase, open **SQL Editor → New query**. Paste the contents of `supabase_schema.sql` and click **Run**.
+## Technologies Used
+- Python
+- Streamlit
+- Pandas
+- Plotly
+- Supabase
+- OpenPyXL
 
-## 2. Deploy on Streamlit Community Cloud
+## Project Structure
+- `app.py` – Main Streamlit application.
+- `requirements.txt` – Required Python packages.
+- `supabase_schema.sql` – Database table setup.
+- `customer_sales_dataset.csv.xlsx` – Sample dataset.
+- `EDA_Internship_Task.ipynb` – Original EDA notebook.
+- `.gitignore` – Excludes sensitive files.
 
-Push the files in this folder to the root of a GitHub repository. Do not commit `.streamlit/secrets.toml` or any real secret key.
+## Local Setup
 
-Create a Streamlit app from that repository with `app.py` as the main file.
+1. Clone the repository:
 
-## 3. Add Streamlit secrets
+   ```bash
+   git clone https://github.com/vankalapatinarendrakumar959-cpu/CodeAlpha_-Exploratory-Data-Analysis-EDA-.git
+   ```
 
-In Streamlit Community Cloud, open your app's **Settings → Secrets** and add:
+2. Open the project folder:
 
-```toml
-SUPABASE_URL = "https://YOUR_PROJECT_ID.supabase.co"
-SUPABASE_SERVICE_KEY = "YOUR_SUPABASE_SECRET_KEY"
-APP_PASSWORD = "YOUR_PRIVATE_APP_PASSWORD"
-```
+   ```bash
+   cd CodeAlpha_-Exploratory-Data-Analysis-EDA-
+   ```
 
-Use the Supabase **Secret API key** (server-side only), not the publishable key. Never put it in GitHub or share it publicly.
+3. Install dependencies:
 
-## 4. Run locally (optional)
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-```bash
-pip install -r requirements.txt
-streamlit run app.py
-```
+4. Configure Supabase credentials using Streamlit secrets.
 
-Create `.streamlit/secrets.toml` locally using the same TOML values shown above.
+5. Run the application:
 
-## Notes
+   ```bash
+   streamlit run app.py
+   ```
 
-- Data is stored in Supabase and persists across app restarts.
-- The app password is a shared workspace password, not separate user accounts.
-- The service key has privileged access; keep it only in Streamlit secrets.
+## Supabase Configuration
+
+The application uses Supabase for permanent database storage.
+
+Run the SQL commands in `supabase_schema.sql` using the Supabase SQL Editor.
+
+Configure these secrets in Streamlit Community Cloud:
+
+- `SUPABASE_URL`
+- `SUPABASE_SERVICE_KEY`
+- `APP_PASSWORD`
+
+Never publish your actual secret key or password in GitHub.
+
+## Deployment
+
+The application can be deployed using Streamlit Community Cloud by connecting this GitHub repository and configuring the required secrets.
+
+## Author
+Veeraraghavulu
+
+## License
+This project is intended for educational and internship purposes.
